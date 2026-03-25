@@ -3,7 +3,7 @@ from telebot import types
 
 from lists import greetings
 
-bot = telebot.TeleBot("8711860651:AAGOsuMhhbb5V5TQ-SX-MaKSahCPFXssUkk")
+bot = telebot.TeleBot("Token")
 
 def start_keyboard():
 	keybord = types.ReplyKeyboardMarkup(resize_keyboard=True)
