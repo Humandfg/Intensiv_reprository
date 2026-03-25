@@ -5,7 +5,21 @@ import keyboards
 from lists import greetings
 from secret import API_TOKEN
 
+<<<<<<< HEAD
 bot = telebot.TeleBot(API_TOKEN)
+=======
+bot = telebot.TeleBot("Token")
+
+def start_keyboard():
+	keybord = types.ReplyKeyboardMarkup(resize_keyboard=True)
+
+	keybord.add(
+		types.KeyboardButton(text = "👋 Привет"),
+		types.KeyboardButton(text = "Отправь книгу")
+	)
+
+	return keybord
+>>>>>>> 9b6516ca817a54c911ccf5b28461cc3e989c2598
 
 @bot.message_handler(commands=["start"])
 def start_message(message):
@@ -36,6 +50,7 @@ def echo_all(message):
 		message.chat.id, 
 		"Городам нужны деревья. Зелень, зеленочка нужна.")
 
+<<<<<<< HEAD
 @bot.callback_query_handler(func=lambda callback: True)
 def handle_callback(callback):
 	bot.answer_callback_query(callback.id)
@@ -51,3 +66,6 @@ def handle_callback(callback):
 		)
 
 bot.infinity_polling()
+=======
+bot.infinity_polling()
+>>>>>>> 9b6516ca817a54c911ccf5b28461cc3e989c2598
