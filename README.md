@@ -1,2 +1,2 @@
-8727077532:AAHc5SoM87NQuVlsNBwkejgVV7IY-2yoqac
+https://github.com/rootpolzovatel/Intensiv_repository
 
